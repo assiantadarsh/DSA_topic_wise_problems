@@ -3,7 +3,6 @@ using namespace std;
 
 // Sum 1 to n
 
-
 // Parametrized Recursion
 
 // int sum(int i, int s) {
